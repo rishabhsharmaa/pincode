@@ -1,0 +1,27 @@
+{
+  "name": "bangalore-pincode-explorer",
+  "version": "1.0.0",
+  "description": "Full-stack Bangalore Pincode & Locality Explorer",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "seed": "npm --prefix server run seed",
+    "seed:fetch": "npm --prefix server run seed:fetch",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build:client": "npm --prefix client run build",
+    "build:server": "npm --prefix server run build"
+  },
+  "keywords": [
+    "bangalore",
+    "pincode",
+    "india-post",
+    "postal-code",
+    "react",
+    "express",
+    "prisma",
+    "sqlite"
+  ],
+  "author": "",
+  "license": "MIT"
+}

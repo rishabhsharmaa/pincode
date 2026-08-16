@@ -1,0 +1,25 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Pincode {
+  id             Int      @id @default(autoincrement())
+  pincode        String
+  areaName       String
+  taluk          String   @default("")
+  district       String   @default("Bangalore")
+  state          String   @default("Karnataka")
+  division       String   @default("")
+  region         String   @default("")
+  officeType     String   @default("")
+  deliveryStatus String   @default("")
+  createdAt      DateTime @default(now())
+
+  @@index([pincode])
+  @@index([areaName])
+}
